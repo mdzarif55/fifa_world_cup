@@ -360,3 +360,294 @@ tbody tr:hover{
 }
 
 }
+
+/* ===========================
+   Responsive Design
+=========================== */
+
+/* Laptop */
+@media (max-width: 1024px) {
+
+    .hero-content h1 {
+        font-size: 52px;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+    }
+
+    .ticket-sold {
+        margin: 30px;
+        gap: 20px;
+    }
+
+    .ticket-sold h1 {
+        font-size: 48px;
+    }
+
+    .city {
+        gap: 25px;
+    }
+
+    .city-img {
+        flex: 0 0 300px;
+    }
+
+    .city-img img {
+        width: 100%;
+        height: 330px;
+    }
+
+    .city-content h2 {
+        font-size: 34px;
+    }
+
+    .cities h1,
+    .schedule h1,
+    .sponsors h2 {
+        font-size: 38px;
+    }
+}
+
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    *{
+        margin:0;
+        padding:0;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .pri-btn {
+        padding: 10px 24px;
+    }
+
+    .hero-section img {
+        height: 75vh;
+    }
+
+    .hero-content {
+        left: 6%;
+        right: 6%;
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .ticket-sold {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+        gap: 35px;
+        margin: 40px 20px;
+    }
+
+    .ticket-sold h1 {
+        font-size: 44px;
+    }
+
+    .city {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .city:nth-child(even) {
+        flex-direction: column;
+    }
+
+    .city-img {
+        width: 100%;
+        flex: unset;
+    }
+
+    .city-img img {
+        width: 100%;
+        height: 350px;
+    }
+
+    .city-content ul {
+        text-align: left;
+    }
+
+    .schedule {
+        width: 95%;
+        padding: 20px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 650px;
+    }
+
+    .schedule h1,
+    .cities h1,
+    .sponsors h2 {
+        font-size: 34px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .sponsor-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-top {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+}
+
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-section img {
+        height: 65vh;
+        border-radius: 8px;
+    }
+
+    .hero-content {
+        left: 20px;
+        right: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .pri-btn {
+        padding: 10px 22px;
+        font-size: 14px;
+    }
+
+    .ticket-sold {
+        flex-direction: column;
+        gap: 25px;
+        margin: 30px 15px;
+    }
+
+    .ticket-sold h1 {
+        font-size: 34px;
+    }
+
+    .ticket-sold p {
+        font-size: 14px;
+    }
+
+    .cities {
+        width: 92%;
+        margin: 50px auto;
+    }
+
+    .cities h1 {
+        font-size: 28px;
+        margin-bottom: 35px;
+    }
+
+    .city {
+        gap: 25px;
+    }
+
+    .city-img img {
+        height: 260px;
+    }
+
+    .city-content h2 {
+        font-size: 26px;
+    }
+
+    .city-content p,
+    .city-content li {
+        font-size: 15px;
+    }
+
+    .schedule {
+        margin: 50px auto;
+        padding: 15px;
+    }
+
+    .schedule h1 {
+        font-size: 28px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+    }
+
+    .sponsors {
+        margin: 50px auto;
+    }
+
+    .sponsors h2 {
+        font-size: 28px;
+    }
+
+    .sponsor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 25px;
+    }
+
+    .footer {
+        padding: 40px 20px;
+    }
+
+    .footer-logo img {
+        width: 140px;
+    }
+
+    .social-icons a {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+
+    .footer-bottom p {
+        font-size: 13px;
+    }
+
+}
